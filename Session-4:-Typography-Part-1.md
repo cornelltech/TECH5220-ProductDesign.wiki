@@ -1,0 +1,37 @@
+Session 4: **Typography Part 1**
+
+*Objective: Practice basic design principles for typography across different form factors and scales*
+
+Lecture:
+
+* Why typography matters more than anything else, why are we spending so much time on it
+
+    * Form of type: Holding your own under the stress of different form factors
+
+    * Typesetting: Usability of information/content
+
+    * Identity: What am I even looking at
+
+* Brief history of type on the web
+
+* Type: what’s the difference?
+
+    * Serif, sans-serif, high contrast, low contrast
+
+    * Comparing and looking at examples
+
+* How to choose type, type tools
+
+    * Google Fonts
+
+    * Typekit, Fontstand, Typewolf
+
+    * Other tools for checking and setting type
+
+Homework:
+
+* Create three related mobile screens that show three levels of typographic hierarchy by scale using given content
+
+* Translate that to three different type families: 1) snobby 2) fun and 3) authoritative
+
+* Bad UX example
