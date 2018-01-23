@@ -42,7 +42,7 @@ Lecture:
 
 Reading: 
 
-*    Introduction to *Are We Human?* by Beatriz Colomina and Mark Wigley
+*    [Introduction to *Are We Human?*](https://drive.google.com/open?id=19T09y4uaxChSGDamMsuSCSncvG-6r1hX) by Beatriz Colomina and Mark Wigley
 
 Homework: 
 
