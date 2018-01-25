@@ -4,7 +4,7 @@ Session 1: **Introduction: what is design?**
 
 Lecture: 
 
-* Introduction
+* Introduction [Slides](https://docs.google.com/presentation/d/1KHT7wtVevhRpxYKQpZfNZvYWQzOxsI9AOnS__xI5GT0/edit#slide=id.g3278718d8c_0_362)
 
     * Why do things look the way they do?
 
