@@ -1,10 +1,11 @@
 Session 1: **Introduction: what is design?** 
+[Slides](https://docs.google.com/presentation/d/1KHT7wtVevhRpxYKQpZfNZvYWQzOxsI9AOnS__xI5GT0/edit#slide=id.g3278718d8c_0_362)
 
 *Objective: Contextualize digital product design within the current state of a broader range of design practices*
 
 Lecture: 
 
-* Introduction [Slides](https://docs.google.com/presentation/d/1KHT7wtVevhRpxYKQpZfNZvYWQzOxsI9AOnS__xI5GT0/edit#slide=id.g3278718d8c_0_362)
+* Introduction 
 
     * Why do things look the way they do?
 
