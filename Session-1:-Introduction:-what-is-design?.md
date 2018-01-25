@@ -43,10 +43,12 @@ Lecture:
 Reading: 
 
 *    [Introduction to *Are We Human?*](https://drive.google.com/open?id=19T09y4uaxChSGDamMsuSCSncvG-6r1hX) by Beatriz Colomina and Mark Wigley
+*    [Key takeaways from NEA's 2017 "Future of Design" and my notes*](https://drive.google.com/open?id=19T09y4uaxChSGDamMsuSCSncvG-6r1hX) by Jacob Rogelberg
+
 
 Homework: 
 
-* Post one example of bad UX moment that you encounter in your daily life. Post a screenshot or screen video + short description of why it’s bad. **You will do this for each session.**
+* Post a video or screenshot of a bad UX moment that you encounter in your daily life. Post a screenshot or screen video + short description of why it’s bad. Experience doesn’t need to be on a phone. You can post a link to YouTube (you can make it unsearchable) and comment, or put a snapshot on a google doc. Explain what it is, why it’s frustrating, why you think it happened, how you would fix it. **You will do this for each session.**
 
 * Post one example of a good UX moment that you encounter in your daily life. Post a screenshot or screen video + short description of why it’s good. Extra kudos if it’s satisfying.
 
