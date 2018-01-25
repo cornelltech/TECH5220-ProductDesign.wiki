@@ -46,6 +46,10 @@ Reading:
 *    [Key takeaways from NEA's 2017 "Future of Design" and my notes*](https://drive.google.com/open?id=19T09y4uaxChSGDamMsuSCSncvG-6r1hX) by Jacob Rogelberg
 
 
+In class:
+Fill out this survey: 
+https://docs.google.com/forms/d/e/1FAIpQLSeBLHVbyTftccG-X0RHG6LcrxN-pKHqr_BkZ3As5IVvd4NnuA/viewform?usp=sf_link
+
 Homework: 
 
 * Post a video or screenshot of a bad UX moment that you encounter in your daily life. Post a screenshot or screen video + short description of why it’s bad. Experience doesn’t need to be on a phone. You can post a link to YouTube (you can make it unsearchable) and comment, or put a snapshot on a google doc. Explain what it is, why it’s frustrating, why you think it happened, how you would fix it. **You will do this for each session.**
