@@ -44,7 +44,7 @@ Lecture:
 Reading: 
 
 *    [Introduction to *Are We Human?*](https://drive.google.com/open?id=19T09y4uaxChSGDamMsuSCSncvG-6r1hX) by Beatriz Colomina and Mark Wigley
-*    [Key takeaways from NEA's 2017 "Future of Design" and my notes*](https://drive.google.com/open?id=19T09y4uaxChSGDamMsuSCSncvG-6r1hX) by Jacob Rogelberg
+*    [Key takeaways from NEA's 2017 "Future of Design" and my notes*](https://www.linkedin.com/pulse/key-takeaways-from-neas-2017-future-design-my-notes-jacob-rogelberg/) by Jacob Rogelberg
 
 
 In class:
