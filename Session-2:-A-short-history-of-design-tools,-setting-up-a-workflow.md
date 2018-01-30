@@ -1,4 +1,4 @@
-Session 2: **A short history of design tools, setting up a workflow**
+Session 2: **A short history of design tools, setting up a workflow** [slides](https://docs.google.com/presentation/d/1W45Nff2psvrFpkLojGmfVPp0N4qw3WAzAZqc2w-GPYY/edit#slide=id.p)
 
 *Objective: Contextualize digital product design within the history of a broader range of design practices; practice using contemporary prototyping tools*
 
