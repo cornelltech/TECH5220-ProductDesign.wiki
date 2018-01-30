@@ -43,5 +43,6 @@ Homework:
     * [https://www.youtube.com/watch?v=GoO1VMjJ9fk&index=1&list=PLZS9rF0GCDI4ulUDut3rt5QrgOd_RW-mJ](https://www.youtube.com/watch?v=GoO1VMjJ9fk&index=1&list=PLZS9rF0GCDI4ulUDut3rt5QrgOd_RW-mJ)
 
     * For Sketch, also read: [https://medium.com/ux-power-tools/a-step-by-step-guide-for-starting-a-new-app-design-project-in-sketch-469df0f24af8](https://medium.com/ux-power-tools/a-step-by-step-guide-for-starting-a-new-app-design-project-in-sketch-469df0f24af8)
+    * https://www.sketchapp.com/extensions/plugins/
 
 * Bad UX example
