@@ -33,9 +33,9 @@ Lecture:
 
 * Create another screen that shows two different colors on two different color backgrounds, where the two framed colors look the same
 
-* Create an interface that shows four different text colors (Default, Secondary, Disabled, Accent) and five different background colors (Background, Brand, Black, Error, Warning, Success) that would be described as "festive"
+* Create an interface that shows four different text colors (Default, Secondary, Disabled, Accent) and five different background colors (Brand, Black, Error, Warning, Success + white) that would be described as "festive"
 
-* Create an interface that shows four different text colors (Default, Secondary, Disabled, Accent) and five different background colors (Background, Brand, Black, Error, Warning, Success) that would be described as "trustworthy"
+* Create an interface that shows four different text colors (Default, Secondary, Disabled, Accent) and five different background colors (Brand, Black, Error, Warning, Success + white) that would be described as "trustworthy"
 
 * Bad UX example
 
