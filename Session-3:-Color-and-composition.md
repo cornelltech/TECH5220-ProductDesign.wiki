@@ -1,4 +1,4 @@
-Session 3: **Color and composition**
+Session 3: **Color and composition** [slides](https://docs.google.com/presentation/d/1yprD61G-rUhbDcDz5Ycz-PL-07_8FyiUk-6Wd0Nr_EE/edit#slide=id.g32b29abd68_0_361)
 
 *Objective: Practice basic design principles for color and composition*
 
@@ -24,6 +24,9 @@ Lecture:
 
     * Accessibility is good for everyone
 
+Reading:
+[The Book that Colored Charles Darwin's World](https://www.newyorker.com/tech/elements/the-book-that-colored-charles-darwins-world)
+
 Homework: 
 
 * Create one screen that shows the same color on two different backgrounds, but the framed color looks different
@@ -36,13 +39,29 @@ Homework:
 
 * Bad UX example
 
+
 Other links: 
 
-[https://meyerweb.com/eric/tools/color-blend/#:::hex](https://meyerweb.com/eric/tools/color-blend/#:::hex)
+Design methods for setting up color
+https://medium.com/ux-power-tools/5-things-to-do-before-you-start-your-next-design-file-in-sketch-or-preparing-your-design-mise-en-ff7ea9fe3722
+https://medium.com/ux-power-tools/making-stylesheets-in-sketch-47ac1f274cdc
 
-[https://www.hongkiat.com/blog/best-color-tools-for-web-designers/](https://www.hongkiat.com/blog/best-color-tools-for-web-designers/)
+https://material.io/guidelines/style/color.html#color-themes
+http://www.utdallas.edu/~melacy/pages/2D_Design/Itten_ColorContrasts/IttenColorContrasts.html
 
-[https://material.io/guidelines/style/color.html#color-themes](https://material.io/guidelines/style/color.html#color-themes)
+https://www.hongkiat.com/blog/best-color-tools-for-web-designers/
 
-[https://material.io/color/#!/?view.left=0&view.right=0](https://material.io/color/#!/?view.left=0&view.right=0)
+Color tools:
+https://meyerweb.com/eric/tools/color-blend/#:::hex
+https://coolors.co/a62639-db324d-56494e-a29c9b-511c29
+https://material.io/color/#!/?view.left=0&view.right=0
+https://colourco.de/
+https://www.brandcolors.net/
+
+Accessibility checkers:
+https://webaim.org/resources/contrastchecker/
+http://accessible-colors.com/
+https://webaim.org/resources/contrastchecker/
+
+
 
