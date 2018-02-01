@@ -16,12 +16,12 @@ Lecture:
 
     * CMYK, RGB, HEX, HSB/HSL 
 
-    * There’s no such thing as color on a screen
+    * Color in CSS, Sketch, Figma
 
-* Accessibility
+* Color process
 
-    * Primary considerations
-
+    * Choosing primary, secondary, tertiary colors
+    * Black and white
     * Accessibility is good for everyone
 
 ## Reading:
