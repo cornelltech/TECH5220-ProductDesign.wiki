@@ -4,17 +4,17 @@ Session 3: **Color and composition** [slides](https://docs.google.com/presentati
 
 Lecture:
 
-* "There is no such thing as color, only the interaction of color"
+* Why we pick certain colors
+* Color is relative
+* Albers: "There is no such thing as color, only the interaction of color"
 
     * Understanding color relationships
-
+    * Color identification, transparency
     * The associative nature of color
 
-    * What colors "mean"
+* Color models
 
-* All your color models right here
-
-    * CMYK, RGB, HEX 
+    * CMYK, RGB, HEX, HSB/HSL 
 
     * There’s no such thing as color on a screen
 
@@ -24,10 +24,10 @@ Lecture:
 
     * Accessibility is good for everyone
 
-Reading:
+## Reading:
 [The Book that Colored Charles Darwin's World](https://www.newyorker.com/tech/elements/the-book-that-colored-charles-darwins-world)
 
-Homework: 
+## Homework: 
 
 * Create one screen that shows the same color on two different backgrounds, but the framed color looks different
 
@@ -40,27 +40,39 @@ Homework:
 * Bad UX example
 
 
-Other links: 
+## Other links: 
 
-Design methods for setting up color
+### Design methods for setting up color
+
 https://medium.com/ux-power-tools/5-things-to-do-before-you-start-your-next-design-file-in-sketch-or-preparing-your-design-mise-en-ff7ea9fe3722
+
 https://medium.com/ux-power-tools/making-stylesheets-in-sketch-47ac1f274cdc
 
+
 https://material.io/guidelines/style/color.html#color-themes
+
 http://www.utdallas.edu/~melacy/pages/2D_Design/Itten_ColorContrasts/IttenColorContrasts.html
 
 https://www.hongkiat.com/blog/best-color-tools-for-web-designers/
 
-Color tools:
+### Color tools:
+
 https://meyerweb.com/eric/tools/color-blend/#:::hex
+
 https://coolors.co/a62639-db324d-56494e-a29c9b-511c29
+
 https://material.io/color/#!/?view.left=0&view.right=0
+
 https://colourco.de/
+
 https://www.brandcolors.net/
 
-Accessibility checkers:
+### Accessibility checkers:
+
 https://webaim.org/resources/contrastchecker/
+
 http://accessible-colors.com/
+
 https://webaim.org/resources/contrastchecker/
 
 
