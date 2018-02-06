@@ -28,7 +28,8 @@ Lecture:
 
     * Other tools for checking and setting type
 
-Homework:
+
+### Homework:
 
 * Create three related mobile screens that show three levels of typographic hierarchy by scale using given content
 
