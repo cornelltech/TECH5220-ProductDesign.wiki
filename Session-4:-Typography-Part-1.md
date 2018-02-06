@@ -1,4 +1,4 @@
-Session 4: **Typography Part 1**
+Session 4: **Typography Part 1** [slides](https://docs.google.com/presentation/d/16ZeFJSPpAqaQJw4n3-nRQ_WJSBjVItA1vQxBlaZjO54/edit#slide=id.g32fe673408_3_223)
 
 *Objective: Practice basic design principles for typography across different form factors and scales*
 
