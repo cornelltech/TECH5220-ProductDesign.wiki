@@ -36,18 +36,25 @@ Homework:
 
 * Bad UX example
 
-Other links:
 
-[Google Fonts](https://fonts.google.com/)
-
-[Typekit](https://typekit.com/)
-
-[Fontstand](https://fontstand.com/)
+### Font links:
 
 [Typewolf](https://www.typewolf.com/)
 
+[Fontstand](https://fontstand.com/)
 
-Font tools:
+[Typekit](https://typekit.com/)
+
+[Google Fonts](https://fonts.google.com/)
+
+
+
+
+
+
+
+
+### Font tools:
 
 [What the font mobile](http://www.myfonts.com/WhatTheFont/mobile/)
 
@@ -60,7 +67,7 @@ Font tools:
 [Tinytype](http://jordanm.co.uk/tinytype/)
 
 
-Tool-specific tools:
+### Tool-specific tools:
 
 [Custom fonts in Figma](https://help.figma.com/text/using-local-fonts)
 
