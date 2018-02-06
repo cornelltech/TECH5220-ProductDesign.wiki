@@ -35,3 +35,17 @@ Homework:
 * Translate that to three different type families: 1) snobby 2) fun and 3) authoritative
 
 * Bad UX example
+
+Other links:
+[Google Fonts](https://fonts.google.com/)
+[Typekit](https://typekit.com/)
+[Fontstand](https://fontstand.com/)
+[Typewolf](https://www.typewolf.com/)
+
+Font tools:
+[What the font mobile](http://www.myfonts.com/WhatTheFont/mobile/)
+[What the font desktop](https://www.myfonts.com/WhatTheFont/)
+[WhatFont Chrome plugin](https://chrome.google.com/webstore/detail/whatfont/jabopobgcpjmedljpbcaablpmlmfcogm?hl=en)
+[Typecast](http://typecast.com/)
+[Tinytype](http://jordanm.co.uk/tinytype/)
+
