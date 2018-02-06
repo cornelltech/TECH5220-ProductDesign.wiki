@@ -37,15 +37,33 @@ Homework:
 * Bad UX example
 
 Other links:
+
 [Google Fonts](https://fonts.google.com/)
+
 [Typekit](https://typekit.com/)
+
 [Fontstand](https://fontstand.com/)
+
 [Typewolf](https://www.typewolf.com/)
 
+
 Font tools:
+
 [What the font mobile](http://www.myfonts.com/WhatTheFont/mobile/)
+
 [What the font desktop](https://www.myfonts.com/WhatTheFont/)
+
 [WhatFont Chrome plugin](https://chrome.google.com/webstore/detail/whatfont/jabopobgcpjmedljpbcaablpmlmfcogm?hl=en)
+
 [Typecast](http://typecast.com/)
+
 [Tinytype](http://jordanm.co.uk/tinytype/)
 
+
+Tool-specific tools:
+
+[Custom fonts in Figma](https://help.figma.com/text/using-local-fonts)
+
+[Sketch text styles](https://medium.com/sketch-app/typography-in-sketch-3-linked-text-styles-9946a32af688)
+
+[More typography tools in Sketch](https://www.toptal.com/designers/sketch/typography-design-tutorial-in-sketch)
