@@ -31,9 +31,9 @@ Lecture:
 
 ### Homework:
 
-* Create three related mobile screens that show three levels of typographic hierarchy by scale using given content
+* Create three mobile-sized screens that show three levels of typographic hierarchy by scale using given content. You can create this in relationship to your startup studio project, or use my example, which I will put at the top of the artifact sheet after class.
 
-* Translate that to three different type families: 1) snobby 2) fun and 3) authoritative
+* Translate that to three different type presentations, all black and white: 1) snobby 2) fun and 3) authoritative. Choose a base typeface (for paragraph content) and a headline typeface (for headers). They can be bold and normal in the same family, or two different families.
 
 * Bad UX example
 
