@@ -37,7 +37,8 @@ Lecture:
 
 * Bad UX example
 
-Some reading and watching:
+
+### Some reading and watching:
 
 
 Jürg Lehni, [Typeface as Programme](https://www.typotheque.com/articles/typeface_as_programme): A nice connection of programming and type design. Jürg's brother Urs Lehni designed the Circular typeface from LineTo.
@@ -66,10 +67,15 @@ Tobias Frère-Jones, [In Letters We Trust](https://vimeo.com/140275016): Tobias 
 
 
 ### 🔥🔥Font foundries:
+
 [Klim Type Foundry](https://klim.co.nz/)
+
 [Commercial Type](https://commercialtype.com/)
+
 [LineTo](https://lineto.com/)
+
 [Frere Jones Type] (https://frerejones.com/)
+
 [Grilli Type](https://www.grillitype.com/)
 
 
