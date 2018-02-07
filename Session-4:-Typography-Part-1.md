@@ -15,6 +15,8 @@ Lecture:
 * Brief history of type on the web
 
 * Type: what’s the difference?
+    
+    * Type history and classifications
 
     * Serif, sans-serif, high contrast, low contrast
 
