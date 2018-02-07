@@ -74,7 +74,7 @@ Tobias Frère-Jones, [In Letters We Trust](https://vimeo.com/140275016): Tobias 
 
 [LineTo](https://lineto.com/)
 
-[Frere Jones Type] (https://frerejones.com/)
+[Frere Jones Type](https://frerejones.com/)
 
 [Grilli Type](https://www.grillitype.com/)
 
