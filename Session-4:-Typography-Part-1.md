@@ -51,11 +51,15 @@ Tobias Frère-Jones, [In Letters We Trust](https://vimeo.com/140275016): Tobias 
 
 ### Font collections:
 
+
 [Typewolf](https://www.typewolf.com/)
+
 
 [Fontstand](https://fontstand.com/)
 
+
 [Typekit](https://typekit.com/)
+
 
 [Google Fonts](https://fonts.google.com/)
 
