@@ -2,7 +2,7 @@ Session 5: **Typography Part 2** [slides](https://docs.google.com/presentation/d
 
 *Objective: Practice basic design principles for typography across different form factors and scales*
 
-Lecture:
+### Lecture:
 
 * Basic typesetting rules
 
@@ -30,7 +30,18 @@ Lecture:
 
     * Typesetting and accessibility
 
-Homework: 
+
+### Some reading and watching:
+
+Jürg Lehni, [Typeface as Programme](https://www.typotheque.com/articles/typeface_as_programme): A nice connection of programming and type design. Jürg's brother Urs Lehni designed the Circular typeface from LineTo.
+
+
+Paul Ford, [The Sixth Stage of Grief is Retro-Computing: Networks without Networks](https://medium.com/message/networks-without-networks-7644933a3100): Not strictly about type, more about history, but he does get to talking about type and Apple interfaces and how that all came to be.
+
+
+Tobias Frère-Jones, [In Letters We Trust](https://vimeo.com/140275016): Tobias is one of the best type designers and type historians on earth. This is a great talk on the history of type and security, also about tools.
+
+### Homework: 
 
 * Take what you did in the last class and extend it to a vertical tablet screen, horizontal tablet screen, and desktop screen. Follow **all** of the rules that we covered, and increase contrast as you scale up. Keep everything black and white.
 
