@@ -1,4 +1,4 @@
-Session 5: **Typography Part 2**
+Session 5: **Typography Part 2** [slides](https://docs.google.com/presentation/d/1IsGRqU07g4lLmlv76PrFbm8ba2Z6YLuUepYlMI-lLPs/edit#slide=id.g30e224c536_0_30)
 
 *Objective: Practice basic design principles for typography across different form factors and scales*
 
@@ -32,11 +32,9 @@ Lecture:
 
 Homework: 
 
-* Take what you did in the last class and extend it to a watch screen, tablet screen, and desktop screen
+* Take what you did in the last class and extend it to a vertical tablet screen, horizontal tablet screen, and desktop screen. Follow **all** of the rules that we covered, and increase contrast as you scale up. Keep everything black and white.
 
-* Choose the appropriate hierarchy for each level
-
-* Take the whole set and make another version that uses different methods to express hierarchy
+* Take the whole set and make another version that uses other methods like color and transparency to indicate hierarchy.
 
 * Bad UX example
 
