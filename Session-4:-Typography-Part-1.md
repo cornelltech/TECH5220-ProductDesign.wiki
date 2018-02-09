@@ -58,6 +58,9 @@ Tobias Frère-Jones, [In Letters We Trust](https://vimeo.com/140275016): Tobias 
 [Typewolf](https://www.typewolf.com/)
 
 
+[Fonts in Use](https://fontsinuse.com/)
+
+
 [Fontstand](https://fontstand.com/)
 
 
@@ -80,6 +83,7 @@ Tobias Frère-Jones, [In Letters We Trust](https://vimeo.com/140275016): Tobias 
 
 [Grilli Type](https://www.grillitype.com/)
 
+[Colophon](https://www.colophon-foundry.org/)
 
 
 
