@@ -40,4 +40,4 @@ Homework:
 
 * Go through corresponding tutorials
 
-* Take one of your bad UX examples and re-make it as it works now: choose one that corresponds to your ability to render, post the prototype
+* Take a sequence that is part of (or related to) your startup studio project and mock up the flow using Invision or Figma. Don't spend too much time styling the elements (type, color, etc.) – instead think through the specific sequence or flow of content and action.
