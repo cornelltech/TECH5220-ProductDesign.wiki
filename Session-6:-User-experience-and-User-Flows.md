@@ -53,6 +53,8 @@ Lecture:
 * [Christina Xu on WeChat in China](https://radiichina.com/b-side-china-ep3/)
 * [Christina Xu on Chinese UX](https://womentalkdesign.com/video/convenient-friction-observations-on-chinese-ux-in-practice/)
 
+More readings:
+* [A pretty good reading list is here](https://medium.com/interactive-mind/the-only-ux-reading-list-ever-d420edb3f4ff)
 
 Other links:
 * [Laws of UX](https://lawsofux.com/)
