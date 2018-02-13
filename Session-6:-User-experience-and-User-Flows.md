@@ -34,7 +34,7 @@ Lecture:
 
     * testing, looking, trying, testing
 
-Homework: 
+## Homework: 
 
 * Download either **Invision** (if you are using Sketch) or **Framer** (if you are using Figma)
 
@@ -42,6 +42,12 @@ Homework:
 
 * Take a sequence that is part of (or related to) your startup studio project and mock up the flow using Invision or Figma. Don't spend too much time styling the elements (type, color, etc.) – instead think through the specific sequence or flow of content and action.
 
-** Other readings:
+## Reading and Watching:
 
 * [On Computer Skill Levels](https://www.nngroup.com/articles/computer-skill-levels/)
+* 
+
+Other links:
+* [Laws of UX](https://lawsofux.com/)
+* [Common UX patterns](https://codepen.io/patterns)
+* [On accessibility](https://alistapart.com/article/my-accessibility-journey-what-ive-learned-so-far)
