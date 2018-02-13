@@ -46,6 +46,7 @@ Lecture:
 
 * [On Computer Skill Levels](https://www.nngroup.com/articles/computer-skill-levels/)
 * [Clayton Christensen's Jobs to Be Done](https://www.youtube.com/watch?v=Q63PZR7mG70)
+* 
 
 Other links:
 * [Laws of UX](https://lawsofux.com/)
