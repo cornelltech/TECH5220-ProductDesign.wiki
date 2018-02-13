@@ -1,4 +1,4 @@
-Session 6: **User experience and User Flows**
+Session 6: **User experience and User Flows** [slides](https://docs.google.com/presentation/d/1ev3mhLzWkQVWIt6f6d0jyfeuoN9jWsL2rV3y8Z78iGE/edit#slide=id.g30f13b3007_0_406)
 
 *Objective: Assess and articulate good and bad design practices in terms of experience and accessibility *
 
