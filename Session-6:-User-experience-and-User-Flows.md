@@ -45,10 +45,12 @@ Lecture:
 
 * Take a sequence that is part of (or related to) your startup studio project and mock up the flow using Invision or Figma. Don't spend too much time styling the elements (type, color, etc.) – instead think through the specific sequence or flow of content and action, and the location of elements.
 
-## Reading and Watching:
+## Reading, Watching, Listening:
 
 * [On Computer Skill Levels](https://www.nngroup.com/articles/computer-skill-levels/)
 * [Clayton Christensen's Jobs to Be Done](https://www.youtube.com/watch?v=Q63PZR7mG70)
+* [Brian Chesky Interview on Masters of Scale](https://mastersofscale.com/brian-chesky-handcrafted/)
+* [Christina Xu on WeChat in China](https://radiichina.com/b-side-china-ep3/)
 
 
 Other links:
