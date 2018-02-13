@@ -44,4 +44,4 @@ Homework:
 
 ** Other readings:
 
-*[On Computer Skill Levels](https://www.nngroup.com/articles/computer-skill-levels/)
+* [On Computer Skill Levels](https://www.nngroup.com/articles/computer-skill-levels/)
