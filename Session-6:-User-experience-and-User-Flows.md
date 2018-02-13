@@ -52,3 +52,4 @@ Other links:
 * [Laws of UX](https://lawsofux.com/)
 * [Common UX patterns](https://codepen.io/patterns)
 * [On accessibility](https://alistapart.com/article/my-accessibility-journey-what-ive-learned-so-far)
+* [Why icons are ruining interfaces](https://axesslab.com/icons-ruining-interfaces/)
