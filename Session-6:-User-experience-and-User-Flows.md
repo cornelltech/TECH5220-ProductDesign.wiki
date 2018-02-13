@@ -51,6 +51,7 @@ Lecture:
 * [Clayton Christensen's Jobs to Be Done](https://www.youtube.com/watch?v=Q63PZR7mG70)
 * [Brian Chesky Interview on Masters of Scale](https://mastersofscale.com/brian-chesky-handcrafted/)
 * [Christina Xu on WeChat in China](https://radiichina.com/b-side-china-ep3/)
+* [Christina Xu on Chinese UX](https://womentalkdesign.com/video/convenient-friction-observations-on-chinese-ux-in-practice/)
 
 
 Other links:
