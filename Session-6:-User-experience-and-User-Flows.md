@@ -39,14 +39,17 @@ Lecture:
 * Download either **Invision** (if you are using Sketch) or **Framer** (if you are using Figma)
 
 * Go through corresponding tutorials
+* [Invision](https://www.youtube.com/watch?v=1H7Ql9hmbuM)
+* [Framer 1](https://www.youtube.com/watch?v=WNZBcCfawII)
+* [Framer 2](https://www.youtube.com/watch?v=3zaxrXK7Nac)
 
-* Take a sequence that is part of (or related to) your startup studio project and mock up the flow using Invision or Figma. Don't spend too much time styling the elements (type, color, etc.) – instead think through the specific sequence or flow of content and action.
+* Take a sequence that is part of (or related to) your startup studio project and mock up the flow using Invision or Figma. Don't spend too much time styling the elements (type, color, etc.) – instead think through the specific sequence or flow of content and action, and the location of elements.
 
 ## Reading and Watching:
 
 * [On Computer Skill Levels](https://www.nngroup.com/articles/computer-skill-levels/)
 * [Clayton Christensen's Jobs to Be Done](https://www.youtube.com/watch?v=Q63PZR7mG70)
-* 
+
 
 Other links:
 * [Laws of UX](https://lawsofux.com/)
