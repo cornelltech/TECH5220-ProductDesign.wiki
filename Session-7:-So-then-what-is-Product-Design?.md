@@ -30,13 +30,14 @@ Lecture:
 
 * Find an example of a dark pattern, post with a short explanation of why the company is doing it and why the effects are not good for users.
 
-Other links: 
+### Other links: 
 
-[James Bridle on YouTube Kids](https://medium.com/@jamesbridle/something-is-wrong-on-the-internet-c39c471271d2)
+* [James Bridle on YouTube Kids](https://medium.com/@jamesbridle/something-is-wrong-on-the-internet-c39c471271d2)
 
-[Trevor Paglen on Images and Data Collection](https://thenewinquiry.com/invisible-images-your-pictures-are-looking-at-you/)
+* [Trevor Paglen on Images and Data Collection](https://thenewinquiry.com/invisible-images-your-pictures-are-looking-at-you/)
 
-[Stop stalking your users](https://www.poynter.org/news/want-readers-start-trusting-you-again-stop-stalking-them-across-internet)
+* [Stop stalking your users](https://www.poynter.org/news/want-readers-start-trusting-you-again-stop-stalking-them-across-internet)
 
-[How to design an addictive product](https://medium.com/swlh/how-to-design-an-addicting-product-29b948c427de)
+* [How to design an addictive product](https://medium.com/swlh/how-to-design-an-addicting-product-29b948c427de)
 
+* [Faruk Ates's A Dao of Product Design](http://alistapart.com/article/dao-of-product-design)
