@@ -2,7 +2,7 @@ Session 7: **So then what is product design?** [slides](https://docs.google.com/
 
 *Objective: Situate design decisions within larger issues of accessibility, ethics, and societal impact*
 
-Lecture:
+### Lecture:
 
 * What’s the difference between UX Design and Product Design?
 
