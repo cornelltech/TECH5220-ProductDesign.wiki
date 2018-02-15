@@ -8,17 +8,13 @@ Lecture:
 
 * Product Design = UX design and everything else you need to think about
 
-    * Speed
+    * Complexity and speed
 
     * Ecosystem
 
-    * Platform
+    * Effects beyond the product
 
-    * Scale
-
-    * Identity
-
-* Ethical considerations
+* More ethical considerations
 
     * Dark patterns
 
@@ -26,16 +22,21 @@ Lecture:
 
     * Accountability
 
-Homework: 
+### In-class exercise: 
 
-* Fix your bad UX example in terms of its UI: post jpgs of before and after
+### Homework: 
 
-* Find an example of dark patterns, post with a short description
+* Prototype an product interaction that is part of your company. If possible, model the part that is the most unique to your company. So if you have a special onboarding experience, or a specific kind of interaction that you think would be unfamiliar to the user, create that part.
+
+* Find an example of a dark pattern, post with a short explanation of why the company is doing it and why the effects are not good for users.
 
 Other links: 
 
-https://www.poynter.org/news/want-readers-start-trusting-you-again-stop-stalking-them-across-internet
+[James Bridle on YouTube Kids](https://medium.com/@jamesbridle/something-is-wrong-on-the-internet-c39c471271d2)
 
-https://thenewinquiry.com/invisible-images-your-pictures-are-looking-at-you/
+[Trevor Paglen on Images and Data Collection](https://thenewinquiry.com/invisible-images-your-pictures-are-looking-at-you/)
 
-https://medium.com/swlh/how-to-design-an-addicting-product-29b948c427de
+[Stop stalking your users](https://www.poynter.org/news/want-readers-start-trusting-you-again-stop-stalking-them-across-internet)
+
+[How to design an addictive product](https://medium.com/swlh/how-to-design-an-addicting-product-29b948c427de)
+
