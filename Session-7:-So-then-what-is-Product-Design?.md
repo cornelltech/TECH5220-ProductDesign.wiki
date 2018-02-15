@@ -29,7 +29,7 @@ Fill out [this form](https://docs.google.com/forms/d/e/1FAIpQLScjL5vX58vAGRx8-ps
 
 * Do a competitive analysis of UI/UX for companies related to your product. Take and organize screenshots of all of the touchpoints you can find, then list out fonts, colors, and a critique of the design. Find at least 5 companies in the space you're in. Put them in Google Slides. If you have a teammate in our class, you can work together: just post the same link in the artifact sheet.
 
-* Prototype the user flow product interaction that is part of your startup studio project. If possible, model the part that is the most unique to your company. So if you have a special onboarding experience, or a specific kind of interaction that you think would be unfamiliar to the user, create that part. If you have a teammate in our class, you can work together: just post the same link in the artifact sheet.
+* Prototype a user flow that is part of your startup studio project. If possible, model the part that is the most unique to your company. So if you have a special onboarding experience, or a specific kind of interaction that you think would be unfamiliar to the user, create that part. If you have a teammate in our class, you can work together: just post the same link in the artifact sheet.
 
 * Find an example of a dark pattern, post with a short explanation of why the company is doing it and why the effects are not good for users.
 
