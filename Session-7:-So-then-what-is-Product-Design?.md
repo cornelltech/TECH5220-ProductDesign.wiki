@@ -33,7 +33,7 @@ Fill out [this form](https://docs.google.com/forms/d/e/1FAIpQLScjL5vX58vAGRx8-ps
 
 * Find an example of a dark pattern, post with a short explanation of why the company is doing it and why the effects are not good for users.
 
-### Other links: 
+### Readings/resources: 
 
 * [James Bridle on YouTube Kids](https://medium.com/@jamesbridle/something-is-wrong-on-the-internet-c39c471271d2)
 
@@ -45,4 +45,4 @@ Fill out [this form](https://docs.google.com/forms/d/e/1FAIpQLScjL5vX58vAGRx8-ps
 
 * [Faruk Ates's A Dao of Product Design](http://alistapart.com/article/dao-of-product-design)
 
-*[On Dark patterns](https://darkpatterns.org/)
+* [On Dark patterns](https://darkpatterns.org/)
