@@ -42,3 +42,5 @@ Fill out [this form](https://docs.google.com/forms/d/e/1FAIpQLScjL5vX58vAGRx8-ps
 * [How to design an addictive product](https://medium.com/swlh/how-to-design-an-addicting-product-29b948c427de)
 
 * [Faruk Ates's A Dao of Product Design](http://alistapart.com/article/dao-of-product-design)
+
+*[On Dark patterns](https://darkpatterns.org/)
