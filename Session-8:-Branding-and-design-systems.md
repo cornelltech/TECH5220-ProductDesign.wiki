@@ -35,3 +35,4 @@ Other links:
 [https://www.canva.com/learn/50-meticulous-style-guides-every-startup-see-launching/](https://www.canva.com/learn/50-meticulous-style-guides-every-startup-see-launching/)
 
 [https://design.google/library/designing-span-2017/](https://design.google/library/designing-span-2017/)
+[https://www.subtraction.com/2018/02/15/how-to-redesign-a-tech-logo/](https://www.subtraction.com/2018/02/15/how-to-redesign-a-tech-logo/)
