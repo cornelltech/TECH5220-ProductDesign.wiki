@@ -1,4 +1,4 @@
-Session 8: **Branding and design systems**
+Session 8: **Branding and design systems** [slides](https://docs.google.com/presentation/d/1Y-CAm6AXQHNSVv21FXRoCqsg3UW4C3a9MhWNcMk0brQ/edit#slide=id.g3345b9a48c_0_213)
 
 *Objective: Appreciate and articulate the importance of brand identity and design systems in the making of digital products*
 
