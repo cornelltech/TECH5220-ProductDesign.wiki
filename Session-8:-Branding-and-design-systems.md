@@ -76,6 +76,7 @@ Lecture:
 
 Homework: 
 
+* Do the checklist yourself
 * Revise your prototype according to the checklist
 * Create a mini style guide
 
