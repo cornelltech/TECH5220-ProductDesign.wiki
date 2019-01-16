@@ -31,8 +31,8 @@ Homework:
 * Get an account on [**Figma**](https://www.figma.com/)
 
 * Go through these corresponding tutorials: 
-[Figma end-to-end](https://www.youtube.com/watch?time_continue=4&v=T0kRCTOX0zY)
-[Figma Basics](https://www.youtube.com/playlist?list=PLXDU_eVOJTx6zk5MDarIs0asNoZqlRG23)
+* [Figma end-to-end](https://www.youtube.com/watch?time_continue=4&v=T0kRCTOX0zY)
+* [Figma Basics](https://www.youtube.com/playlist?list=PLXDU_eVOJTx6zk5MDarIs0asNoZqlRG23)
 
    
 * Bad UX example
