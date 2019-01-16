@@ -24,9 +24,7 @@ Lecture:
 
 Reading:
 
-*    Maciej Ceglowski, Web Design: The First 100 Years 
-
-* [http://idlewords.com/talks/web_design_first_100_years.htm](http://idlewords.com/talks/web_design_first_100_years.htm)
+*    [Maciej Ceglowski, Web Design: The First 100 Years ](http://idlewords.com/talks/web_design_first_100_years.htm)
 
 Homework:
 
