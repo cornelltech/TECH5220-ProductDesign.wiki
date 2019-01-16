@@ -30,9 +30,9 @@ Homework:
 
 * Get an account on [**Figma**](https://www.figma.com/)
 
-* Go through these corresponding tutorials
-
-    * Figma Tutorial: Go through all 12 of these: [Getting started with Figma](https://www.youtube.com/playlist?list=PLXDU_eVOJTx7QHLShNqIXL1Cgbxj7HlN4)
+* Go through these corresponding tutorials: 
+[Figma end-to-end](https://www.youtube.com/watch?time_continue=4&v=T0kRCTOX0zY)
+[Figma Basics](https://www.youtube.com/playlist?list=PLXDU_eVOJTx6zk5MDarIs0asNoZqlRG23)
 
    
 * Bad UX example
