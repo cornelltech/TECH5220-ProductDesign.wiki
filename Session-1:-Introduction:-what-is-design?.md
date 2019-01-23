@@ -52,7 +52,7 @@ In class:
 Fill out this survey: 
 https://docs.google.com/forms/d/e/1FAIpQLScfS6c-0gVS3qv_fJJg5kMNvdtwwA-J2JH3xuvsPbrJEAItbQ/viewform?usp=sf_link
 
-Homework: 
+Homework (due 11pm Wednesday): 
 
 * Post a video or screenshot of a bad UX moment that you encounter in your daily life. Post a screenshot or screen video + short description of why it’s bad. Experience doesn’t need to be on a phone. You can post a link to YouTube (you can make it unsearchable) and comment, or put a snapshot on a google doc. Explain: **1) what it is, 2) why it’s frustrating, 3) why you think it happened, 4) how you would fix it.** _**You will do this for each session.**_
 
