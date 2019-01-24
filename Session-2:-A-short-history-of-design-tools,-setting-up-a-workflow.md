@@ -25,6 +25,7 @@ Lecture:
 Reading:
 
 *    [Maciej Ceglowski, Web Design: The First 100 Years](http://idlewords.com/talks/web_design_first_100_years.htm)
+* [Embracing open design in 2019](https://www.goabstract.com/blog/embracing-open-design-in-2019/)
 
 Homework:
 
