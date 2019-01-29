@@ -44,6 +44,10 @@ Lecture:
 
 ### Design methods for setting up color
 
+https://v2.designsystem.digital.gov/design-tokens/color/overview/
+
+https://v2.designsystem.digital.gov/design-tokens/color/system-tokens/
+
 https://medium.com/ux-power-tools/5-things-to-do-before-you-start-your-next-design-file-in-sketch-or-preparing-your-design-mise-en-ff7ea9fe3722
 
 https://medium.com/ux-power-tools/making-stylesheets-in-sketch-47ac1f274cdc
