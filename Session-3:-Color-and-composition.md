@@ -37,6 +37,8 @@ Lecture:
 
 * Create an interface that shows four different text colors (Default, Secondary, Disabled, Accent) and five different background colors (Brand, Black, Error, Warning, Success + white) that would be described as "trustworthy"
 
+* In Figma, create them all in *one* document using a mobile template of your choice, click the play button, then click "share prototype" for the link. Place this link (not the link to your Figma file) in the artifact sheet.
+
 * Bad UX example
 
 
