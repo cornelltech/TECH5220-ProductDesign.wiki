@@ -51,6 +51,8 @@ Paul Ford, [The Sixth Stage of Grief is Retro-Computing: Networks without Networ
 
 Tobias Frère-Jones, [In Letters We Trust](https://vimeo.com/140275016): Tobias is one of the best type designers and type historians on earth. This is a great talk on the history of type and security, also about tools.  
 
+### Working with fonts in Figma:
+https://help.figma.com/article/250-working-with-fonts
 
 ### Font collections:
 
