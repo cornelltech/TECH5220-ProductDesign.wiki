@@ -35,7 +35,8 @@ Lecture:
 
 * Create three mobile-sized screens that show three levels of typographic hierarchy by scale using given content. You can create this in relationship to your startup studio project, or use my example, which I will put at the top of the artifact sheet after class.
 
-* Translate that to three different type presentations, all black and white: 1) snobby 2) fun and 3) authoritative. Choose a base typeface (for paragraph content) and a headline typeface (for headers). They can be bold and normal in the same family, or two different families.
+* Translate that to three different type presentations, all black and white: 1) snobby 2) fun and 3) authoritative. Choose a base typeface (for paragraph content, also known as body copy) and a display typeface (for headers and titles). They can be bold and normal in the same family, or two different families. 
+_Some pointers: 1) You can use display type (type that only looks good big because it has a lot of contrast or details) only for things that are big, like headers and titles. Display type looks terrible as body copy (fonts used for paragraphs of text). 2) You can use your base typeface for body copy as display type if you are going to scale it 1.5x or 2x or more. 3) A lot of contemporary design, in part for efficiency and in part for aesthetics, will use one typeface (like Roboto, for example) but use different weights for different purposes. So, for example, using the lightest or heaviest would be bad for body copy, but pretty nice for big text._
 
 * Bad UX example
 
