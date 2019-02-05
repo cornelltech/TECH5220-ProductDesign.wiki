@@ -43,9 +43,12 @@ Tobias Frère-Jones, [In Letters We Trust](https://vimeo.com/140275016): Tobias 
 
 ### Homework: 
 
-* Take what you did in the last class and extend it to a vertical tablet screen, horizontal tablet screen, and desktop screen. Follow **all** of the rules that we covered, and increase contrast as you scale up. Keep everything black and white.
+* Take one of the typographic hierarchies you did in the last class and copy and paste it into a new Figma file. Extend it to a vertical tablet screen and and desktop screen (you should have 9 artboards). Follow **all** of the rules that we covered, and increase contrast as you scale up. Keep everything black and white.
 
-* Take the whole set and make another version that uses other methods like color and transparency to indicate hierarchy.
+* Copy the whole set of nine and make another version that uses other methods like color and transparency to indicate hierarchy.
+
+* Hit the play button and share the prototype into the artifact sheet.
+
 
 * Bad UX example
 
