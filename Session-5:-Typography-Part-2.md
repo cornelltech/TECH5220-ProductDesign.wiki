@@ -41,7 +41,7 @@ Paul Ford, [The Sixth Stage of Grief is Retro-Computing: Networks without Networ
 
 Tobias Frère-Jones, [In Letters We Trust](https://vimeo.com/140275016): Tobias is one of the best type designers and type historians on earth. This is a great talk on the history of type and security, also about tools.
 
-### Homework: 
+### Homework: Due by 9am Tuesday, February 12
 
 * Take one of the typographic hierarchies you did in the last class and copy and paste it into a new Figma file. Extend it to a vertical tablet screen and and desktop screen (you should have 9 artboards). Follow **all** of the rules that we covered, and increase contrast as you scale up. Keep everything black and white.
 
