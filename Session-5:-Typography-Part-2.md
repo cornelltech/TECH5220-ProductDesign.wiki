@@ -49,7 +49,7 @@ Tobias Frère-Jones, [In Letters We Trust](https://vimeo.com/140275016): Tobias 
 
 * Hit the play button and share the prototype into the artifact sheet.
 
-*Some things to think about:
+_Some things to think about:_
 
 If you look at the examples in the slides, you will see that the scale of type as expressed in a ratio to be different.
 
