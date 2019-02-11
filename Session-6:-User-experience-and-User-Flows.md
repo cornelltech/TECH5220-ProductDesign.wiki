@@ -36,14 +36,14 @@ Lecture:
 
 ## Homework: 
 
-* Download either **Invision** (if you are using Sketch) or **Framer** (if you are using Figma)
-
-* Go through corresponding tutorials
-* [Invision](https://www.youtube.com/watch?v=1H7Ql9hmbuM)
-* [Framer 1](https://www.youtube.com/watch?v=WNZBcCfawII)
-* [Framer 2](https://www.youtube.com/watch?v=3zaxrXK7Nac)
+*Watch the first five tutorials under "prototyping and collaboration" here:
+[https://www.youtube.com/channel/UCQsVmhSa4X-G3lHlUtejzLA](https://www.youtube.com/channel/UCQsVmhSa4X-G3lHlUtejzLA)
 
 * Take a sequence that is part of (or related to) your startup studio project and mock up the flow using Invision or Figma. Don't spend too much time styling the elements (type, color, etc.) – instead think through the specific sequence or flow of content and action, and the location of elements.
+
+If you have front-end coding skills, consider taking Framer for a test drive:
+* [Framer 1](https://www.youtube.com/watch?v=WNZBcCfawII)
+* [Framer 2](https://www.youtube.com/watch?v=3zaxrXK7Nac)
 
 ## Reading, Watching, Listening:
 
