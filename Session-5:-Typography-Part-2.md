@@ -43,12 +43,21 @@ Tobias Frère-Jones, [In Letters We Trust](https://vimeo.com/140275016): Tobias 
 
 ### Homework: Due by 9am Tuesday, February 12
 
-* Take one of the typographic hierarchies you did in the last class and copy and paste it into a new Figma file. Extend it to a vertical tablet screen and and desktop screen (you should have 9 artboards). Follow **all** of the rules that we covered, and increase contrast as you scale up. Keep everything black and white.
+* Take one of the typographic hierarchies you did (a set of three with the same font choices) in the last class and copy and paste it into a new Figma file. Extend it to a vertical tablet screen and and desktop screen (you should have 9 artboards). Follow **all** of the rules that we covered, and increase contrast as you scale up. Keep everything black and white.
 
 * Copy the whole set of nine and make another version that uses other methods like color and transparency to indicate hierarchy.
 
 * Hit the play button and share the prototype into the artifact sheet.
 
+*Some things to think about:
+
+If you look at the examples in the slides, you will see that the scale of type as expressed in a ratio to be different.
+
+So, on a larger screen, the biggest type might be 3 or 4 times as large as the smallest type on the screen. This is because on a bigger surface, the smaller things can be a lot smaller than the bigger things and everything can still stay legible.
+
+On a smaller screen, you’ll find that the ratio drops. There are constraints on a smaller screen: small type can only go so small before it’s illegible, and large type can only go so large before you have to break it up with hyphens (or it takes over the whole screen). 
+
+This is why when you look at a site on mobile, it’s not just the big thing shrunk down, with all the proportions the same.
 
 * Bad UX example
 
