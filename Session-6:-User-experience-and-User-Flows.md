@@ -34,7 +34,7 @@ Lecture:
 
     * testing, looking, trying, testing
 
-## Homework: 
+## Homework (due 9am Tuesday, February 19): 
 
 *Watch the first five tutorials under "prototyping and collaboration" here:
 [https://www.youtube.com/channel/UCQsVmhSa4X-G3lHlUtejzLA](https://www.youtube.com/channel/UCQsVmhSa4X-G3lHlUtejzLA)
