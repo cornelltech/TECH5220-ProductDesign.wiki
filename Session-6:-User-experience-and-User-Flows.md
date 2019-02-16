@@ -54,7 +54,7 @@ If you have front-end coding skills, consider taking Framer for a test drive:
 * [Brian Chesky Interview on Masters of Scale](https://mastersofscale.com/brian-chesky-handcrafted/)
 * [Christina Xu on WeChat in China](https://radiichina.com/b-side-china-ep3/)
 * [Christina Xu on Chinese UX](https://womentalkdesign.com/video/convenient-friction-observations-on-chinese-ux-in-practice/)
-*{Designing for the Next Billion Users](https://www.youtube.com/watch?v=38fbB8wCPzg)
+* [Designing for the Next Billion Users](https://www.youtube.com/watch?v=38fbB8wCPzg)
 
 More readings:
 * [A pretty good reading list is here](https://medium.com/interactive-mind/the-only-ux-reading-list-ever-d420edb3f4ff)
