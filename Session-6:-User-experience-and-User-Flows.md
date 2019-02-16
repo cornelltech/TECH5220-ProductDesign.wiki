@@ -36,7 +36,9 @@ Lecture:
 
 ## Homework (due 9am Tuesday, February 19): 
 
-*Watch the first five tutorials under "prototyping and collaboration" here:
+* Bad UX
+
+* Watch the first five tutorials under "prototyping and collaboration" here:
 [https://www.youtube.com/channel/UCQsVmhSa4X-G3lHlUtejzLA](https://www.youtube.com/channel/UCQsVmhSa4X-G3lHlUtejzLA)
 
 * Take a sequence that is part of (or related to) your startup studio project and mock up the flow using Invision or Figma. Don't spend too much time styling the elements (type, color, etc.) – instead think through the specific sequence or flow of content and action, and the location of elements.
