@@ -23,7 +23,7 @@ Session 7: **So then what is product design?** [slides](https://docs.google.com/
     * Accountability
 
 ### In-class exercise: 
-Fill out [this form](https://docs.google.com/forms/d/e/1FAIpQLScjL5vX58vAGRx8-pst90pOjrxIezbp_Yb_EN928lIkbcQIlg/viewform).
+Fill out [this form](https://docs.google.com/forms/d/e/1FAIpQLSdDGlRlfflc7x5ZcPouhBHqxvSkY7MRkjT30pSpXH7Nkr4R3A/viewform?usp=sf_link).
 
 ### Homework: 
 
