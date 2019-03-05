@@ -78,7 +78,7 @@ Homework:
 
 * Do the checklist yourself
 * Revise your prototype according to the checklist
-* Create a mini style guide
+* Create a mini style guide within your Figma document
 
 Other links: 
 
