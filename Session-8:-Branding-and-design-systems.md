@@ -86,6 +86,7 @@ Then (by Tuesday March 12):
 * Revise your prototype according to the checklist
 * Create a mini style guide within your Figma document, post it
 
+That's it! You are done!
 
 Other links: 
 
