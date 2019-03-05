@@ -74,11 +74,18 @@ Lecture:
     * Go to conferences like Clarity and An Event Apart that focus on systems and accessibility
     * Look at every little thing and always be asking why is it like that, why does it look like that
 
-Homework: 
+Homework (by Thursday March 7): 
+* Copy this checklist into a new google doc: http://bit.ly/2HAhC0B
+* Find a user flow in the artifact sheet you want to review
+* Highlight the project’s link in yellow
+* Complete the checklist 
+* Upload it into the designated spot in the artifact sheet under the reviewed student’s name
 
-* Do the checklist yourself
+Then (by Tuesday March 12):
+* Do the checklist yourself for your own flow, post it
 * Revise your prototype according to the checklist
-* Create a mini style guide within your Figma document
+* Create a mini style guide within your Figma document, post it
+
 
 Other links: 
 
