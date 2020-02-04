@@ -30,7 +30,7 @@ Lecture:
 
     * Other tools for checking and setting type
 
-
+<h3>Homework:</h3>
 ### Homework:
 
 * Create three mobile-sized screens that show three levels of typographic hierarchy by scale using given content. You can create this in relationship to your startup studio project, or use my example, which I will put at the top of the artifact sheet after class.
